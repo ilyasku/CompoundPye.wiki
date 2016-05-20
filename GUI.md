@@ -60,9 +60,20 @@ A columnar neuron can have connections to itself or other neurons within the sam
 * You can add neurons in the tab `cells connecting neighbouring columns`. These are considered to be between neighbouring columns. This might not make much sense in a anatomical way (I think neurons are considered to be strictly within one column, and only their axons/dendrites stretch to neighbouring columns), but comes in very handy for the algorithm creating the complete network: for each neuron you add here, there will be one copy for each neighbourhood connection (an edge between two columns, in a graph theoretical way; more on neighbourhood in next section).
 <IMAGE FOR ILLUSTRATION NEEDED!>
 
-* The last category are `tangential cells`. Here, instead of neuron types of which multiple copies may exist, every neuron will be present only once (or once per eye/neighbourhood cluster). Connections thus work a bit different, and are described on a [separate page](ConnectionsOfTangentialCells) (or rather, will be described as soon as I find the time!).
+* The last category are `tangential cells`. Here, instead of neuron types of which multiple copies may exist, every neuron will be present only once (or once per eye/neighbourhood cluster). Connections thus work a bit different, and are described on a [separate page](ConnectionsOfTangentialCells) (or rather, will be described as soon as I find the time!).  
+These cells can e.g. receive input from the same neuron type of all columns, or provide input to all neurons of a certain type in all columns.  
 
 ### Sensors
 
+This tab provides an editor to modify sensor properties. You can add sensors, specify their position and properties and so on.
+
+#### Ommatidial map
+
+Instead of specifying sensors manually, you can also hit the button `create photoreceptors using ommatidial map`. This will automatically fill the editor with photoreceptors with position and properties based on work by [Geurten et al. (2014)](#bibliography)
+
 ### Output
- 
+
+
+# Bibliography
+
+* Geurten BRH, Jähde P, Corthals K, Göpfert MC. Saccadic body turns in walking *Drosophila*. *Frontiers in Behavioral Neuroscience*. 2014;8:365. doi:10.3389/fnbeh.2014.00365.
