@@ -19,7 +19,7 @@ Modifyable aspects are grouped under different tabs.
 ### System
 
 In the system tab you can configure parameters regarding the outline of the simulation, i.e. the `time step dt` for every update step, and the total time to be simulated. Both will heavily **affect the run time** of your simulation, since the number of update steps will be 
-![](http://mathurl.com/jvenc6q)
+![](http://mathurl.com/jvenc6q.png)
 ```
 N = T_{sim}/dt.
 ```
