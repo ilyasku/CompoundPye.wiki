@@ -19,9 +19,8 @@ Modifyable aspects are grouped under different tabs.
 ### System
 
 In the system tab you can configure parameters regarding the outline of the simulation, i.e. the `time step dt` for every update step, and the total time to be simulated. Both will heavily **affect the run time** of your simulation, since the number of update steps will be 
-![](http://mathurl.com/jvenc6q.png)
 ```
-N = T_{sim}/dt.
+![](http://mathurl.com/gms4pco.png).
 ```
 So if you want to observe an effect that appears after 30s, make sure you do not set the simulation time to e.g. 1000s, or you might end up with a simulation that unneccessarily requires days.  
 
