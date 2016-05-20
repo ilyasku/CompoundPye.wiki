@@ -76,4 +76,4 @@ Instead of specifying sensors manually, you can also hit the button `create phot
 
 # Bibliography
 
-* Geurten BRH, Jähde P, Corthals K, Göpfert MC. Saccadic body turns in walking *Drosophila*. *Frontiers in Behavioral Neuroscience*. 2014;8:365. doi:10.3389/fnbeh.2014.00365.
+* Geurten BRH, Jähde P, Corthals K, Göpfert MC. [Saccadic body turns in walking *Drosophila*](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4205811/). *Frontiers in Behavioral Neuroscience*. 2014;8:365. doi:10.3389/fnbeh.2014.00365.
