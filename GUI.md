@@ -13,7 +13,7 @@ By the command `cp_GUI.py` you can start CompoundPye's main GUI, which allows yo
 
 ## Tabs
 
-Modifyable aspects are grouped under different tabs.
+Modifiable aspects are grouped under different tabs.
 <IMAGE>
 
 ### System
@@ -60,7 +60,7 @@ A columnar neuron can have connections to itself or other neurons within the sam
 * You can add neurons in the tab `cells connecting neighbouring columns`. These are considered to be between neighbouring columns. This might not make much sense in a anatomical way (I think neurons are considered to be strictly within one column, and only their axons/dendrites stretch to neighbouring columns), but comes in very handy for the algorithm creating the complete network: for each neuron you add here, there will be one copy for each neighbourhood connection (an edge between two columns, in a graph theoretical way; more on neighbourhood in next section).
 <IMAGE FOR ILLUSTRATION NEEDED!>
 
-
+* The last category are `tangential cells`. Here, instead of neuron types of which multiple copies may exist, every neuron will be present only once (or once per eye/neighbourhood cluster). Connections thus work a bit different, and are described on a [separate page](ConnectionsOfTangentialCells) (or rather, will be described as soon as I find the time!).
 
 ### Sensors
 
