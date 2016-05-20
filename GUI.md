@@ -42,6 +42,26 @@ Click on a stimulus' name to edit its properties. It can be created using a `pre
 
 ### Circuit
 
+The ciruict tab is basically an editor in which you can 
+
+* add neurons,
+
+* edit a neurons properties (click on neuron's name),
+
+* add a neurons connections,
+
+* remove neurons.
+
+Since insects' compound eyes are retinotopic and columnar structured, the editor tries to capture just that: 
+
+* If you add a neuron in the tab `cells in column`, you are actually adding a neuron type, that shows up in every column. CompoundPye will create one column per sensor (can be added in the sensor tab, see next section). Only columnar neurons can receive direct input from a sensor. If you want a neuron to receive direct input from the column's sensor, click on its `connections` button, and check the box `receive input from column's sensor` in the pop-up.  
+A columnar neuron can have connections to itself or other neurons within the same column, or to neurons in direct vicinity of this column (neighbouring columns or neurons between this and a neighbouring column).
+
+* You can add neurons in the tab `cells connecting neighbouring columns`. These are considered to be between neighbouring columns. This might not make much sense in a anatomical way (I think neurons are considered to be strictly within one column, and only their axons/dendrites stretch to neighbouring columns), but comes in very handy for the algorithm creating the complete network: for each neuron you add here, there will be one copy for each neighbourhood connection (an edge between two columns, in a graph theoretical way; more on neighbourhood in next section).
+<IMAGE FOR ILLUSTRATION NEEDED!>
+
+
+
 ### Sensors
 
 ### Output
