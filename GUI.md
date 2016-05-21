@@ -65,13 +65,17 @@ These cells can e.g. receive input from the same neuron type of all columns, or 
 
 ### Sensors
 
-This tab provides an editor to modify sensor properties. You can add sensors, specify their position and properties and so on.
+This tab provides an editor to modify sensor properties. You can add sensors, specify their position and properties and so on.  
+Sensors can form a 'neighbourhood connection', determining which sensors are considered to be neighbours. Neurons in one column will form connections with neurons in other columns only if they are considered neighbouring columns.
 
 #### Ommatidial map
 
-Instead of specifying sensors manually, you can also hit the button `create photoreceptors using ommatidial map`. This will automatically fill the editor with photoreceptors with position and properties based on work by [Geurten et al. (2014)](#bibliography)
+Instead of specifying sensors manually, you can also hit the button `create photoreceptors using ommatidial map`. This will automatically fill the editor with photoreceptors with position and properties based on work by [Geurten et al. (2014)](#bibliography). Currently only the ommatidial map of *Drosophila melanogaster* is available.  
+You can choose to include photoreceptors of one or both eyes. If you include both eyes, tangential cells (in the circuit tab) will be created twice, i.e. once for each eye.
 
 ### Output
+
+In the output tab, you can specify where to store the produced output files, and of which neurons and sensors you want to store data.
 
 
 # Bibliography
