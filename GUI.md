@@ -80,4 +80,4 @@ In the output tab, you can specify where to store the produced output files, and
 
 # Bibliography
 
-* Geurten BRH, Jähde P, Corthals K, Göpfert MC. [Saccadic body turns in walking *Drosophila*](http://www.ncbi.nlm.nih.gov/pmc/articles/PMC4205811/). *Frontiers in Behavioral Neuroscience*. 2014;8:365. doi:10.3389/fnbeh.2014.00365.
+* Geurten BRH, Jähde P, Corthals K, Göpfert MC. Saccadic body turns in walking *Drosophila*. *Frontiers in Behavioral Neuroscience*. 2014;8:365. doi:[10.3389/fnbeh.2014.00365](http://dx.doi.org/10.3389/fnbeh.2014.00365).
